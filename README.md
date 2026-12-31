@@ -39,7 +39,10 @@ const vikashin = {
 <img width="100%" src="https://raw.githubusercontent.com/CypherNinjaa/CypherNinjaa/activity/snake.svg" alt="Animated cyan snake moving through my GitHub contributions">
 
 <p align="center">
-  <a href="mailto:vikashkelly@gmail.com">Email</a> · <a href="https://twitter.com/vikashintech">X</a> · <a href="https://linkedin.com/vikashintech">LinkedIn</a>
+  <a href="https://vikashin.tech/"><img width="24%" src="assets/portfolio.svg" alt="Portfolio"></a>
+  <a href="mailto:vikashkelly@gmail.com"><img width="24%" src="assets/email.svg" alt="Email"></a>
+  <a href="https://twitter.com/vikashintech"><img width="24%" src="assets/x.svg" alt="X"></a>
+  <a href="https://linkedin.com/vikashintech"><img width="24%" src="assets/linkedin.svg" alt="LinkedIn"></a>
 </p>
 
 <img width="100%" src="assets/skyline.png" alt="A lone shinobi overlooking the violet skyline">

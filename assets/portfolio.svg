@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 80" width="250" height="80">
+<title>Portfolio</title>
+<defs>
+<linearGradient id="night" x2="1" y2="1"><stop stop-color="#271944"/><stop offset="1" stop-color="#091422"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#c179ff"/><stop offset="1" stop-color="#37dff5"/></linearGradient>
+<linearGradient id="flash"><stop stop-color="white" stop-opacity="0"/><stop offset=".5" stop-color="white" stop-opacity=".16"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
+<clipPath id="cut"><path d="M17 4H247V62L233 76H3V18Z"/></clipPath>
+</defs>
+<style>
+@keyframes sweep{0%{transform:translateX(-90px)}30%,100%{transform:translateX(300px)}}
+@media (prefers-reduced-motion:no-preference){.shine{animation:sweep 5s 0s ease-in-out infinite both}}
+</style>
+<path d="M17 4H247V62L233 76H3V18Z" fill="url(#night)" stroke="url(#edge)" stroke-width="2"/>
+<path d="M26 4H57M193 76H224" stroke="#43efff" stroke-width="4"/>
+<g transform="translate(46 40)" fill="none" stroke="#43efff" stroke-width="2.6" stroke-linejoin="round"><circle r="17"/><ellipse rx="8" ry="17"/><path d="M-17 0H17"/></g>
+<text x="78" y="50" fill="#f6f4ff" font-family="Arial,sans-serif" font-size="30" font-weight="bold">Portfolio</text>
+<g clip-path="url(#cut)"><g class="shine"><rect x="-5" y="0" width="74" height="80" transform="skewX(-24)" fill="url(#flash)"/></g></g>
+</svg>
