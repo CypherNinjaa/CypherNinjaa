@@ -45,4 +45,7 @@ const vikashin = {
   <a href="https://linkedin.com/vikashintech"><img width="24%" src="assets/linkedin.svg" alt="LinkedIn"></a>
 </p>
 
-<img width="100%" src="assets/skyline.png" alt="A lone shinobi overlooking the violet skyline">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/skyline.png">
+  <img width="100%" src="assets/skyline.gif" alt="A shinobi’s scarf catches the wind above the shimmering violet skyline">
+</picture>
