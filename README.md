@@ -25,10 +25,16 @@ const vikashin = {
 <img width="49%" src="assets/mys-ranchi.svg" alt="MYS Ranchi — Community platform">
 <a href="https://github.com/CypherNinjaa/BatteryPulse"><img width="49%" src="assets/batterypulse.svg" alt="BatteryPulse — Wireless battery monitor"></a>
 <br>
-<a href="https://github.com/CypherNinjaa/OASIS-Cafe-and-Restaurant"><img width="49%" src="assets/oasis-cafe.svg" alt="Oasis Cafe — Restaurant in Patna"></a>
+<a href="https://bca.vikashin.tech/"><img width="49%" src="assets/bca-dojo.svg" alt="BCA Dojo — Interactive notes, labs and quizzes"></a>
 <a href="https://github.com/CypherNinjaa/study_schedule"><img width="49%" src="assets/study-schedule.svg" alt="Study Schedule — Study planner"></a>
 <br>
 </p>
+
+<img width="100%" src="https://raw.githubusercontent.com/CypherNinjaa/CypherNinjaa/activity/stats.svg" alt="GitHub stats and coding streak over the last 365 days">
+
+<img width="100%" src="assets/map.svg" alt="Contribution Map">
+
+<img width="100%" src="https://raw.githubusercontent.com/CypherNinjaa/CypherNinjaa/activity/snake.svg" alt="Animated cyan snake moving through my GitHub contributions">
 
 <p align="center">
   <a href="mailto:vikashkelly@gmail.com">Email</a> · <a href="https://twitter.com/vikashintech">X</a> · <a href="https://linkedin.com/vikashintech">LinkedIn</a>
