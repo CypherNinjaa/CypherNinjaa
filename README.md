@@ -11,7 +11,10 @@
 ~~~ts
 const vikashin = {
   location: "India",
-  focus: ["Web Apps", "UI/UX", "Clean Architecture"]
+  focus: [
+    "Web Apps", "UI/UX",
+    "Clean Architecture"
+  ]
 }
 ~~~
 
@@ -48,5 +51,6 @@ const vikashin = {
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/skyline.png">
+  <source type="image/webp" srcset="assets/skyline.webp">
   <img width="100%" src="assets/skyline.gif" alt="A shinobi’s scarf catches the wind above the shimmering violet skyline">
 </picture>
