@@ -1,0 +1,37 @@
+name: Profile activity
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 0,6,12,18 * * *'
+permissions:
+  contents: write
+concurrency: profile-activity
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+      - run: python3 .github/activity.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
+        with:
+          github_user_name: CypherNinjaa
+          outputs: |
+            dist/snake.svg?color_snake=%2322eaff&color_dots=%231b2035,%23493175,%237c43c6,%23b561fa,%23efaaff
+      - name: Publish generated artwork
+        run: |
+          grep -q keyframes dist/snake.svg
+          if git ls-remote --exit-code origin refs/heads/activity; then
+            git fetch origin refs/heads/activity
+            git switch -c activity FETCH_HEAD
+          else
+            git switch --orphan activity
+          fi
+          mv dist/*.svg .
+          git add snake.svg stats.svg
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git diff --cached --quiet || git commit -m 'Refresh profile activity'
+          git push origin activity
