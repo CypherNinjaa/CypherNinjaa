@@ -1,5 +1,6 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/still.png">
+  <source type="image/webp" srcset="assets/night.webp">
   <img width="100%" src="assets/night.gif" alt="CypherNinjaa | Full Stack Developer — coding above a rain-soaked city">
 </picture>
 
