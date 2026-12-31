@@ -25,14 +25,14 @@ const vikashin = {
 <img width="100%" src="assets/projects.svg" alt="Featured Projects">
 
 <p align="center">
-<a href="https://github.com/CypherNinjaa/free-storage"><img width="49%" src="assets/ambry.svg" alt="Ambry — Android photo backup"></a>
-<a href="https://github.com/CypherNinjaa/Amiphoria"><img width="49%" src="assets/amiphoria.svg" alt="Amiphoria — Tech &amp; cultural fest"></a>
+<a href="https://github.com/CypherNinjaa/free-storage"><picture><source media="(max-width: 700px)" srcset="assets/mobile/ambry.svg"><img width="49%" src="assets/ambry.svg" alt="Ambry — Android photo backup"></picture></a>
+<a href="https://github.com/CypherNinjaa/Amiphoria"><picture><source media="(max-width: 700px)" srcset="assets/mobile/amiphoria.svg"><img width="49%" src="assets/amiphoria.svg" alt="Amiphoria — Tech &amp; cultural fest"></picture></a>
 <br>
-<img width="49%" src="assets/mys-ranchi.svg" alt="MYS Ranchi — Community platform">
-<a href="https://github.com/CypherNinjaa/BatteryPulse"><img width="49%" src="assets/batterypulse.svg" alt="BatteryPulse — Wireless battery monitor"></a>
+<picture><source media="(max-width: 700px)" srcset="assets/mobile/mys-ranchi.svg"><img width="49%" src="assets/mys-ranchi.svg" alt="MYS Ranchi — Community platform"></picture>
+<a href="https://github.com/CypherNinjaa/BatteryPulse"><picture><source media="(max-width: 700px)" srcset="assets/mobile/batterypulse.svg"><img width="49%" src="assets/batterypulse.svg" alt="BatteryPulse — Wireless battery monitor"></picture></a>
 <br>
-<a href="https://bca.vikashin.tech/"><img width="49%" src="assets/bca-dojo.svg" alt="BCA Dojo — Interactive notes, labs and quizzes"></a>
-<a href="https://github.com/CypherNinjaa/study_schedule"><img width="49%" src="assets/study-schedule.svg" alt="Study Schedule — Study planner"></a>
+<a href="https://bca.vikashin.tech/"><picture><source media="(max-width: 700px)" srcset="assets/mobile/bca-dojo.svg"><img width="49%" src="assets/bca-dojo.svg" alt="BCA Dojo — Interactive notes, labs and quizzes"></picture></a>
+<a href="https://github.com/CypherNinjaa/study_schedule"><picture><source media="(max-width: 700px)" srcset="assets/mobile/study-schedule.svg"><img width="49%" src="assets/study-schedule.svg" alt="Study Schedule — Study planner"></picture></a>
 <br>
 </p>
 
