@@ -3,6 +3,8 @@
   <img width="100%" src="assets/night.gif" alt="CypherNinjaa | Full Stack Developer — coding above a rain-soaked city">
 </picture>
 
+<img width="100%" src="assets/typing.svg" alt="Building web apps with TypeScript, crafting interfaces with React and writing systems code in Rust">
+
 <img width="100%" src="assets/identity.svg" alt="whoami">
 
 ~~~ts

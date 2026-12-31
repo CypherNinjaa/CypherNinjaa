@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="76" viewBox="0 0 1050 76" font-family="Consolas, monospace" font-size="27">
+<title>CypherNinjaa — TypeScript, React and Rust</title>
+<style>
+g { opacity:0 }
+@keyframes show { 0%,33.32% {opacity:1} 33.33%,100% {opacity:0} }
+@keyframes blink { 50% {opacity:0} }
+
+.line0 { animation: show 12s 0s infinite }
+.line0 rect { animation: type0 12s 0s infinite }
+@keyframes type0 {
+  0% { transform:translateX(0); animation-timing-function:steps(33) }
+  15% { transform:translateX(528px) }
+  27% { transform:translateX(528px); animation-timing-function:steps(33) }
+  33%,100% { transform:translateX(0) }
+}
+.line1 { animation: show 12s 4s infinite }
+.line1 rect { animation: type1 12s 4s infinite }
+@keyframes type1 {
+  0% { transform:translateX(0); animation-timing-function:steps(30) }
+  15% { transform:translateX(480px) }
+  27% { transform:translateX(480px); animation-timing-function:steps(30) }
+  33%,100% { transform:translateX(0) }
+}
+.line2 { animation: show 12s 8s infinite }
+.line2 rect { animation: type2 12s 8s infinite }
+@keyframes type2 {
+  0% { transform:translateX(0); animation-timing-function:steps(28) }
+  15% { transform:translateX(448px) }
+  27% { transform:translateX(448px); animation-timing-function:steps(28) }
+  33%,100% { transform:translateX(0) }
+}
+g rect.caret { animation-name: type0,blink; animation-duration:12s,1s; animation-timing-function:linear,steps(1); }
+.line1 rect.caret {animation-name:type1,blink}
+.line2 rect.caret {animation-name:type2,blink}
+@media (prefers-reduced-motion: reduce) {
+  g, g rect {animation:none!important}
+  .line0 {opacity:1}
+  g rect {display:none}
+}
+</style>
+<rect width="1050" height="76" fill="#0d1117"/>
+<text x="174" y="47" fill="#cf91ff" textLength="116" lengthAdjust="spacingAndGlyphs">~/dev $</text>
+
+<g class="line0">
+  <text x="308" y="47" fill="#26e4fa" textLength="528" lengthAdjust="spacingAndGlyphs">Building web apps with TypeScript</text>
+  <rect x="308" width="742" height="76" fill="#0d1117"/>
+  <rect class="caret" x="310" y="24" width="4" height="29" fill="#cf91ff"/>
+</g>
+<g class="line1">
+  <text x="308" y="47" fill="#26e4fa" textLength="480" lengthAdjust="spacingAndGlyphs">Crafting interfaces with React</text>
+  <rect x="308" width="742" height="76" fill="#0d1117"/>
+  <rect class="caret" x="310" y="24" width="4" height="29" fill="#cf91ff"/>
+</g>
+<g class="line2">
+  <text x="308" y="47" fill="#26e4fa" textLength="448" lengthAdjust="spacingAndGlyphs">Writing systems code in Rust</text>
+  <rect x="308" width="742" height="76" fill="#0d1117"/>
+  <rect class="caret" x="310" y="24" width="4" height="29" fill="#cf91ff"/>
+</g>
+</svg>
